@@ -1,4 +1,3 @@
-
 ## Motivación del proyecto
 El proyecto nació con el objetivo de participar en uno de los concursos de la universidad ESPOL en Ecuador, El Reto Del Pacífico, junto con la implementación de nuevas plataformas como es la de MicroPython. Plataforma con la cual además se buscó introducir a las personas en el mundo de la electrónica, programación y robótica, por ser una de las más divertidas e intuitivas como lo es tambien Python.
 
@@ -9,7 +8,7 @@ El proyecto basicamente trata sobre el manejo de una Base Movil orientada al uso
 
 ### Diagrama General
 
-![diagrama general de conexiones](https://github.com/FunPythonEC/Futbol_soccer/blob/master/BaseMovilTelecomunicado/Imagenes/diagramaBaseMovil.png)
+![diagrama general de conexiones](https://github.com/FunPythonEC/Robot_soccer/blob/master/Imagenes/diagramaBaseMovil.png)
 
 
 ### Pasos
@@ -29,8 +28,7 @@ Es necesario ya tener instalado las herramientas como Python junto con sus libre
  
 En el el siguiente diagrama se explica las conexciones entre el modulo ESP01 y el arduino mega, utilizado para este proyecto. 
 
-![Imagen Arduino ESP01](https://github.com/FunPythonEC/Futbol_soccer/blob/master/BaseMovilTelecomunicado/Imagenes/diagramaEquematicoConexiones.jpeg
-)
+![Imagen Arduino ESP01](https://github.com/FunPythonEC/Robot_soccer/blob/master/Imagenes/diagramaEquematicoConexiones.jpeg)
 
 ## Citas y referencias
 * [PyGame Joystick](https://www.pygame.org/docs/ref/joystick.html)
